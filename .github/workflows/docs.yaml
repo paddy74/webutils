@@ -10,7 +10,7 @@ on:
     branches: [main]
     paths:
       - mkdocs/**
-      - thispackage/**/*.py
+      - pywebutils/**/*.py
       - README.md
       - CHANGELOG.md
       - LICENSE
@@ -50,7 +50,7 @@ jobs:
   publish:
     # on release, push to main, or manual dispatch
     if: >-
-      github.repository == 'paddy74/thispackage-name' &&
+      github.repository == 'paddy74/pywebutils' &&
       (
         (
           github.event_name == 'release' &&

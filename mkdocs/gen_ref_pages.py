@@ -73,5 +73,5 @@ def gen_ref_pages(root_dir: Path, source_dir: Path, output_dir: str | Path) -> N
 
 
 root = Path(__file__).parent.parent
-src = root / "thispackage"
+src = root / "pywebutils"
 gen_ref_pages(root, src, "ref")

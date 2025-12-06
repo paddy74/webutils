@@ -1,6 +1,5 @@
 from mkdocs.config.defaults import MkDocsConfig  # pyright: ignore[reportMissingImports]
-
-from thispackage import _version as md
+from pywebutils import _version as md
 
 
 def on_config(config: MkDocsConfig):

@@ -14,4 +14,4 @@ assignees: ""
 
 ## Specifications
 
-- thispackage-fullname version:
+- Python Web Utilities version:

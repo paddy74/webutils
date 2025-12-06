@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "thispackage-name"
+name = "pywebutils"
 description = ""
 readme = "README.md"
 requires-python = ">=3.11"
@@ -16,18 +16,18 @@ dynamic = ["version"]
 build = ["uv ~= 0.9.16"]
 
 #[project.scripts]
-#thispackage = "thispackage.cli:main"
+#pywebutils = "pywebutils.cli:main"
 
 [project.urls]
-Homepage = "https://paddy74.github.io/thispackage-name/"
-Changelog = "https://paddy74.github.io/thispackage-name/about/changelog/"
-Documentation = "https://paddy74.github.io/thispackage-name/"
-Source = "https://github.com/paddy74/thispackage-name/"
+Homepage = "https://paddy74.github.io/pywebutils/"
+Changelog = "https://paddy74.github.io/pywebutils/about/changelog/"
+Documentation = "https://paddy74.github.io/pywebutils/"
+Source = "https://github.com/paddy74/pywebutils/"
 
 [tool.hatch.version]
-path = "thispackage/_version.py"
+path = "pywebutils/_version.py"
 [tool.hatch.build.targets.wheel]
-packages = ["thispackage"]
+packages = ["pywebutils"]
 
 [dependency-groups]
 dev = [
@@ -54,7 +54,7 @@ build_command = """
     git add uv.lock
     uv build
 """
-version_variables = ["thispackage/_version.py:__version__"]
+version_variables = ["pywebutils/_version.py:__version__"]
 commit_message = "chore: release v{version}"
 allow_zero_version = true
 major_on_zero = true
@@ -63,7 +63,7 @@ major_on_zero = true
 patch_tags = ["fix", "build", "perf"]
 
 [tool.basedpyright]
-include = ["thispackage", "tests", "mkdocs"]
+include = ["pywebutils", "tests", "mkdocs"]
 typeCheckingMode = "standard"
 
 venvPath = "."
@@ -87,13 +87,13 @@ testpaths = ["tests"]
 
 [tool.coverage.run]
 branch = true
-source = ["thispackage"]
+source = ["pywebutils"]
 relative_files = true
 
 [tool.coverage.paths]
 source = [
-    "thispackage",
-    "*/site-packages/thispackage",
+    "pywebutils",
+    "*/site-packages/pywebutils",
 ]
 
 [tool.coverage.report]

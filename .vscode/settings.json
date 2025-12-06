@@ -14,7 +14,7 @@
   "python.defaultInterpreterPath": "python",
   "python.analysis.inlayHints.variableTypes": true,
   "python.analysis.inlayHints.functionReturnTypes": true,
-  "python.analysis.extraPaths": ["thispackage"], // src
+  "python.analysis.extraPaths": ["pywebutils"], // src
 
   "autoDocstring.docstringFormat": "sphinx", // PEP287, reStructuredText (reST)
 
@@ -34,7 +34,7 @@
     "mkdocs",
     "mkdocstrings",
     "pyproject",
-    "thispackage",
+    "pywebutils",
     "docstrings",
     "basedpyright",
     "baselevel"

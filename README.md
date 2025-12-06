@@ -2,17 +2,17 @@
 USING THIS TEMPLATE:
 
 1. Update the package name:
-  a. Replace "thispackage-fullname" with the human-readable name of the package (i.e., with casing, spaces, etc.).
-  b. Replace "thispackage-name" with the package's name as it will be shown in GitHub and the package manager (i.e., `pip install thispackage-name`).
-  c. Replace "thispackage" with the package's name as it will be referenced and imported (e.g., `import thispackage`). Rename the `./thispackage` directory to match.
+  a. Replace "Python Web Utilities" with the human-readable name of the package (i.e., with casing, spaces, etc.).
+  b. Replace "pywebutils" with the package's name as it will be shown in GitHub and the package manager (i.e., `pip install pywebutils`).
+  c. Replace "pywebutils" with the package's name as it will be referenced and imported (e.g., `import pywebutils`). Rename the `./pywebutils` directory to match.
 2. Populate the remaining template fields in:
   a. README.md
   b. AGENTS.md
   c. pyproject.toml
-  d. thispackage/_version.py
+  d. pywebutils/_version.py
 -->
 
-# thispackage-name
+# pywebutils
 
 [![PyPI][pypi-img]][pypi-lnk]
 [![License][license-img]][license-lnk]
@@ -20,7 +20,7 @@ USING THIS TEMPLATE:
 [![Code Style][codestyle-img]][codestyle-lnk]
 [![Coverage Status][codecov-img]][codecov-lnk]
 
-`thispackage-name` is <!-- what is the project -->. The project provides <!-- what is the project for -->.
+`pywebutils` is <!-- what is the project -->. The project provides <!-- what is the project for -->.
 
 ## Overview
 
@@ -33,20 +33,20 @@ USING THIS TEMPLATE:
 ### From PyPI
 
 ```bash
-pip install thispackage-name
+pip install pywebutils
 ```
 
 or, with [astral-uv](https://docs.astral.sh/uv/):
 
 ```bash
-uv add thispackage-name
+uv add pywebutils
 ```
 
 ### From source
 
 ```bash
-git clone https://github.com/your-username/thispackage-name.git
-cd thispackage-name
+git clone https://github.com/your-username/pywebutils.git
+cd pywebutils
 pip install .
 ```
 
@@ -134,13 +134,13 @@ Questions or issues? Please open an issue on the repository's issue tracker.
 
 <!-- Badges -->
 
-[pypi-lnk]: https://pypi.org/p/thispackage-name
-[pypi-img]: https://img.shields.io/pypi/v/thispackage-name.svg
-[tests-lnk]: https://github.com/paddy74/thispackage-name/actions/workflows/ci.yaml
-[tests-img]: https://img.shields.io/github/actions/workflow/status/paddy74/thispackage-name/ci.yaml?logo=github&label=tests&branch=main
-[codecov-lnk]: https://codecov.io/github/paddy74/thispackage-name
-[codecov-img]: https://codecov.io/github/paddy74/thispackage-name/graph/badge.svg?token=IH3MTBANTT
+[pypi-lnk]: https://pypi.org/p/pywebutils
+[pypi-img]: https://img.shields.io/pypi/v/pywebutils.svg
+[tests-lnk]: https://github.com/paddy74/pywebutils/actions/workflows/ci.yaml
+[tests-img]: https://img.shields.io/github/actions/workflow/status/paddy74/pywebutils/ci.yaml?logo=github&label=tests&branch=main
+[codecov-lnk]: https://codecov.io/github/paddy74/pywebutils
+[codecov-img]: https://codecov.io/github/paddy74/pywebutils/graph/badge.svg?token=IH3MTBANTT
 [codestyle-lnk]: https://docs.astral.sh/ruff
 [codestyle-img]: https://img.shields.io/badge/code%20style-ruff-000000.svg
 [license-lnk]: ./LICENSE
-[license-img]: https://img.shields.io/pypi/l/thispackage-name?color=light-green&logo=gplv3&logoColor=white
+[license-img]: https://img.shields.io/pypi/l/pywebutils?color=light-green&logo=gplv3&logoColor=white

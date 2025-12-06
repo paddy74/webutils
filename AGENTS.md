@@ -53,13 +53,13 @@ Execute this decision tree for optimal tool selection and code generation:
 
 ## Project Guidelines
 
-This project is an open-source (GPL3) Python package named `thispackage-name`.
+This project is an open-source (GPL3) Python package named `pywebutils`.
 
-- **Project Name**: `thispackage-name`
+- **Project Name**: `pywebutils`
 - **License**: [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
 - **Package Manager**: [uv](https://docs.astral.sh/uv/)
 
-`thispackage-name` is <!-- what is the project -->. The project provides <!-- what is the project for -->.
+`pywebutils` is a collection of utility functions and modules for retrieving content from the web. The project provides <!-- what is the project for -->.
 
 - <!-- list of high-level features -->
 

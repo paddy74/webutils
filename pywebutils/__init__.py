@@ -1,6 +1,6 @@
-"""Top-level package for thispackage-fullname."""
+"""Top-level package for Python Web Utilities."""
 
-from thispackage._version import (
+from pywebutils._version import (
     __author__,
     __copyright__,
     __email__,
@@ -9,7 +9,7 @@ from thispackage._version import (
     __version__,
 )
 
-# from thispackage.client import ExampleClassExport
+# from pywebutils.client import ExampleClassExport
 
 __all__: list[str] = [
     "__author__",

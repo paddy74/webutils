@@ -1,10 +1,10 @@
-site_name: thispackage-name
-site_url: https://paddy74.github.io/thispackage-name/
-site_description: Project documentation for thispackage-name
+site_name: pywebutils
+site_url: https://paddy74.github.io/pywebutils/
+site_description: Project documentation for pywebutils
 
 site_dir: ../site
 
-repo_url: https://github.com/paddy74/thispackage-name/
+repo_url: https://github.com/paddy74/pywebutils/
 edit_uri: blob/main/docs/
 
 theme:
@@ -55,4 +55,4 @@ hooks:
   - hooks.py
 
 watch:
-  - ../thispackage/_version.py
+  - ../pywebutils/_version.py
